@@ -94,7 +94,7 @@ jobs:
 
       - name: Sign in to Microsoft Entra
         if: env.AZURE_DEVOPS_MODE == 'entra'
-        uses: azure/login@a457da9ea143d694b1b9c7c869ebb04ebe844ef5
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
